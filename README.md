@@ -36,6 +36,10 @@ If the file does not exist, Rim opens an empty buffer and creates it when you sa
 
 The bottom bar shows the current file, cursor position, theme, modified state, and shortcuts. The help screen also lists the editing controls and custom theme format.
 
+## Syntax highlighting
+
+Rim highlights Rust (`.rs`), C (`.c`, `.h`), and C++ (`.cc`, `.cpp`, `.cxx`, `.hh`, `.hpp`, `.hxx`) files based on their extension. Keywords, type names, strings, numbers, and comments are colored according to the active theme; other files are shown as plain text.
+
 ## Custom themes
 
 Press **F3**, enter the theme file path, and press Enter. A theme file must contain these `key=value` entries:
